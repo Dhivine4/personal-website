@@ -7,7 +7,7 @@
       <link rel="stylesheet" href="./crapsGame/utility.css">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     </head>
-    <body>
+    <body onload="getNewRandomQuote()">
         <div class="main-section" id="title">
             <h1 class="titleSectionHeader"> Divine website</h1>
             <p class="titleSectiontext">Feel Free to Explore my Portfolio</p>
@@ -93,6 +93,15 @@
                 </div>
             </div>
         </div>
+        <div class="main-section" id="random-quote-generator">
+            <div>
+                <div>Quote: <div id="random-quote-text"></div>
+                </div>
+                <div>Author: <div id="random-quote-author"></div>
+                </div>
+                <div onclick="getNewRandomQuote()">New Quote</div>
+            </div>
+        </div>
     </body>
 </html>
 
@@ -136,6 +145,7 @@ body {
 
 </style>
 <script src="./crapsGame/crapsGame.js"></script>
+<script src="./randomQuotesGenerator/randomQuoteGenerator.js"></script>
 <script src="https://unpkg.com/roll-a-die@2.0.1/dist/roll-a-die.js"></script>
 <script>
     function makeDreamsComeTrue() {
