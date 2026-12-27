@@ -5,6 +5,7 @@
       <link href="https://fonts.googleapis.com/css2?family=Armata&display=swap" rel="stylesheet"> 
       <link rel="stylesheet" href="./crapsGame/craspsGame.css" >
       <link rel="stylesheet" href="./crapsGame/utility.css">
+      <link rel="stylesheet" href="./randomQuotesGenerator/randomQuoteGenetor.css">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     </head>
     <body onload="getNewRandomQuote()">
@@ -95,11 +96,12 @@
         </div>
         <div class="main-section" id="random-quote-generator">
             <div>
-                <div>Quote: <div id="random-quote-text"></div>
+                <div id="random-quote-title"> RANDOM QUOTE GENERATOR</div>
+                <div> <div id="random-quote-text"></div>
                 </div>
-                <div>Author: <div id="random-quote-author"></div>
+                <div> <div id="random-quote-author"></div>
                 </div>
-                <div onclick="getNewRandomQuote()">New Quote</div>
+                <div id="random-quote-button" onclick="getNewRandomQuote()">New Quote</div>
             </div>
         </div>
     </body>
